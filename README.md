@@ -1,0 +1,2 @@
+# vibrazioni
+calcolo vibrazioni
